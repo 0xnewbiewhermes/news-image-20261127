@@ -1,0 +1,8 @@
+# Build artifacts and local verification outputs
+.tmp/
+out/
+preview/
+*.html
+*.log
+telemetry.json
+transcripts.tar.gz
