@@ -52,7 +52,7 @@ function runSpatialTelemetry(edgePath: string, html: string) {
         }
       }
       const truncated = [];
-      const textEls = document.querySelectorAll('.mast-sub, .brief-line1, .brief-fact, .dc-line, .utc-label, .mini-loc, .kicker-text, .map-key-txt, .cert-desc');
+      const textEls = document.querySelectorAll('.mast-sub, .brief-line1, .brief-fact, .dc-line, .utc-label, .mini-loc, .mini-headline, .mini-fact, .kicker-text, .map-key-txt, .cert-desc');
       for (const el of textEls) {
         if (el.scrollWidth > el.clientWidth + 1.5) {
           truncated.push({ cls: el.className, text: el.textContent.trim().slice(0, 80), scrollW: el.scrollWidth, clientW: el.clientWidth });
